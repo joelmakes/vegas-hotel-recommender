@@ -1,0 +1,1 @@
+{"requestContext": {"http": {"method": "POST"}}, "body": "{\"user_continent\": \"North America\", \"period_of_stay\": \"Dec-Feb\", \"traveler_type\": \"Couples\", \"min_stars\": 4, \"required_amenities\": [\"Pool\", \"Spa\"]}"}

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Las Vegas Hotel Recommender</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Website Header -->
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Find Your Perfect Las Vegas Stay</h1>
+        <p>Discover personalized hotel recommendations for your next trip.</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <!-- Travel Preferences -->
+      <section id="preferences" class="panel">
+        <div class="section-header">
+          <h2>Your Travel Preferences</h2>
+          <p>Customize your search to find the right hotel for you.</p>
+        </div>
+
+        <form id="hotel-form">
+          <div class="form-grid">
+            <!-- Continent -->
+            <div class="form-group">
+              <label for="continent">Your Continent</label>
+              <select id="continent" required>
+                <option value="">Select continent</option>
+                <option value="North America">North America</option>
+                <option value="South America">South America</option>
+                <option value="Europe">Europe</option>
+                <option value="Asia">Asia</option>
+                <option value="Africa">Africa</option>
+                <option value="Oceania">Oceania</option>
+              </select>
+            </div>
+
+            <!-- Period of Stay -->
+            <div class="form-group">
+              <label for="season">Period of Stay</label>
+              <select id="season" required>
+                <option value="">Select season</option>
+                <option value="Dec-Feb">December - February</option>
+                <option value="Mar-May">March - May</option>
+                <option value="Jun-Aug">June - August</option>
+                <option value="Sep-Nov">September - November</option>
+              </select>
+            </div>
+
+            <!-- Traveler Type -->
+            <div class="form-group">
+              <label for="traveler">Traveler Type</label>
+              <select id="traveler" required>
+                <option value="">Select traveler type</option>
+                <option value="Business">Business</option>
+                <option value="Couples">Couples</option>
+                <option value="Families">Families</option>
+                <option value="Friends">Friends</option>
+                <option value="Solo">Solo</option>
+              </select>
+            </div>
+
+            <!-- Hotel Rating -->
+            <div class="form-group">
+              <span id="rating-label">Minimum Hotel Rating</span>
+
+              <div
+                class="star-rating"
+                role="group"
+                aria-labelledby="rating-label"
+              >
+                <!-- First two stars are always filled -->
+                <span class="star-fixed" aria-hidden="true">★</span>
+                <span class="star-fixed" aria-hidden="true">★</span>
+
+                <!-- Interactive stars -->
+                <button
+                  type="button"
+                  class="star-button selected"
+                  data-rating="3"
+                  aria-pressed="true"
+                  aria-label="3 stars minimum"
+                >
+                  ★
+                </button>
+
+                <button
+                  type="button"
+                  class="star-button"
+                  data-rating="4"
+                  aria-pressed="false"
+                  aria-label="4 stars minimum"
+                >
+                  ★
+                </button>
+
+                <button
+                  type="button"
+                  class="star-button"
+                  data-rating="5"
+                  aria-pressed="false"
+                  aria-label="5 stars minimum"
+                >
+                  ★
+                </button>
+              </div>
+
+              <input type="hidden" id="stars" value="3" />
+              <small id="star-value">3 stars and above</small>
+            </div>
+          </div>
+
+          <!-- Hotel Amenities -->
+          <fieldset class="amenities">
+            <legend>Required Amenities</legend>
+            <p>Select the amenities you would like your hotel to have.</p>
+
+            <div class="amenities-grid">
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Pool" />
+                <span>Pool</span>
+              </label>
+
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Gym" />
+                <span>Gym</span>
+              </label>
+
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Spa" />
+                <span>Spa</span>
+              </label>
+
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Casino" />
+                <span>Casino</span>
+              </label>
+
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Free internet" />
+                <span>Free Internet</span>
+              </label>
+
+              <label class="amenity">
+                <input type="checkbox" name="amenities" value="Tennis court" />
+                <span>Tennis Court</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Search Button -->
+          <div class="form-actions">
+            <button type="submit" class="search-button">
+              Find My Hotels &rarr;
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Hotel Recommendations -->
+      <section id="recommendations" hidden>
+        <div class="section-header">
+          <h2>Recommended Hotels</h2>
+        </div>
+
+        <p id="status-message" role="status" aria-live="polite"></p>
+
+        <div id="hotel-results"></div>
+      </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="footer"></footer>
+  </body>
+</html>

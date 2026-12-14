@@ -1,0 +1,212 @@
+[
+  {
+    "Hotel name":"Bellagio Las Vegas",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Caesars Palace",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Circus Circus Hotel & Casino Las Vegas",
+    "Hotel stars":3.0,
+    "Pool":"NO",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"NO",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Encore at wynn Las Vegas",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Excalibur Hotel & Casino",
+    "Hotel stars":3.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Hilton Grand Vacations at the Flamingo",
+    "Hotel stars":3.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"NO",
+    "Casino":"NO",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Hilton Grand Vacations on the Boulevard",
+    "Hotel stars":3.5,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Marriott's Grand Chateau",
+    "Hotel stars":3.5,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"NO",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Monte Carlo Resort&Casino",
+    "Hotel stars":4.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"NO"
+  },
+  {
+    "Hotel name":"Paris Las Vegas",
+    "Hotel stars":4.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"The Cosmopolitan Las Vegas",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"The Cromwell",
+    "Hotel stars":4.5,
+    "Pool":"YES",
+    "Gym":"NO",
+    "Tennis court":"NO",
+    "Spa":"NO",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"The Palazzo Resort Hotel Casino",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"The Venetian Las Vegas Hotel",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"The Westin las Vegas Hotel Casino & Spa",
+    "Hotel stars":4.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Treasure Island- TI Hotel & Casino",
+    "Hotel stars":4.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"YES",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Tropicana Las Vegas - A Double Tree by Hilton Hotel",
+    "Hotel stars":4.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"YES",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Trump International Hotel Las Vegas",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"NO",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Tuscany Las Vegas Suites & Casino",
+    "Hotel stars":3.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"YES",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Wyndham Grand Desert",
+    "Hotel stars":3.5,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"YES",
+    "Spa":"NO",
+    "Casino":"NO",
+    "Free internet":"YES"
+  },
+  {
+    "Hotel name":"Wynn Las Vegas",
+    "Hotel stars":5.0,
+    "Pool":"YES",
+    "Gym":"YES",
+    "Tennis court":"YES",
+    "Spa":"YES",
+    "Casino":"YES",
+    "Free internet":"YES"
+  }
+]

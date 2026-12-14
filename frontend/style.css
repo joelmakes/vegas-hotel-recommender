@@ -1,0 +1,356 @@
+/* ===== GENERAL WEBSITE STYLING ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6fa;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+
+.hero {
+  background: linear-gradient(135deg, #111827, #24324d);
+  color: white;
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin: 0 0 15px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  margin: 0;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.container {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.panel {
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.section-header {
+  margin-bottom: 25px;
+}
+
+.section-header h2 {
+  font-size: 1.6rem;
+  margin: 0 0 5px;
+  color: #111827;
+}
+
+.section-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* ===== PREFERENCE FORM ===== */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 1rem;
+  color: #374151;
+  cursor: pointer;
+}
+
+.form-group select:focus {
+  outline: 2px solid #d4a853;
+  outline-offset: 2px;
+}
+
+/* ===== AMENITIES ===== */
+
+.amenities {
+  margin-top: 30px;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.amenities legend {
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0 10px;
+}
+
+.amenities p {
+  margin-top: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.amenity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.amenity:hover {
+  background-color: #fef9ec;
+  border-color: #d4a853;
+}
+
+.amenity input {
+  width: 18px;
+  height: 18px;
+  accent-color: #b88630;
+}
+
+/* ===== SEARCH BUTTON ===== */
+
+.form-actions {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.search-button {
+  background-color: #d4a853;
+  color: #111827;
+  border: none;
+  padding: 15px 45px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.search-button:hover {
+  background-color: #bd913e;
+  transform: translateY(-2px);
+}
+
+.search-button:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 3px;
+}
+
+/* ===== HOTEL RECOMMENDATIONS ===== */
+
+#recommendations {
+  margin-top: 45px;
+}
+
+#status-message {
+  color: #6b7280;
+}
+
+#hotel-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+#recommendations[hidden] {
+  display: none;
+}
+
+/* Cards will be created later using JavaScript */
+
+.hotel-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.hotel-card h3 {
+  margin-top: 0;
+  color: #111827;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+  margin-top: 70px;
+  min-height: 35px;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 55px 20px;
+  }
+
+  .container {
+    margin-top: 25px;
+    padding: 0 15px;
+  }
+
+  .panel {
+    padding: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .amenities {
+    padding: 15px;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== INTERACTIVE STAR RATING ===== */
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star-fixed,
+.star-button {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.star-fixed {
+  color: #d4a853;
+}
+
+.star-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #d1d5db;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+
+.star-button.selected {
+  color: #d4a853;
+}
+
+.star-button:hover {
+  transform: scale(1.15);
+}
+
+.star-button:focus-visible {
+  outline: 2px solid #111827;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+#star-value {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* ===== FIX FORM SECTION LAYOUT ===== */
+
+#preferences #hotel-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+}
+
+/* Keep dropdowns in two columns */
+#preferences .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+}
+
+/* Amenities use the entire row */
+#preferences .amenities {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+}
+
+/* Search button below amenities */
+#preferences .form-actions {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+#preferences .search-button {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* Responsive layout */
+@media (max-width: 650px) {
+  #preferences .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

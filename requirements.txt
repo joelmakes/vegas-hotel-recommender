@@ -1,0 +1,6 @@
+# Trained model metadata reports scikit-learn 1.6.1 and NumPy 2.4.6.
+# Use Python 3.13 to align with the original training environment.
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas>=2.2,<3
+joblib>=1.4,<2
