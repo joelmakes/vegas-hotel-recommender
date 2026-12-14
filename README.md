@@ -248,7 +248,7 @@ Configure:
 
 The deployed endpoint is:
 
-`https://csi0c046d9.execute-api.us-east-1.amazonaws.com/recommend`
+`https://dnothgqn7a9in.cloudfront.net/`
 
 The API endpoint is publicly callable. Request throttling helps manage traffic but does not guarantee a spending limit.
 
